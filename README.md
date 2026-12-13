@@ -1,17 +1,38 @@
-# Day1of50 Portfolio-Website-Interactive
+# Armaan Saraswat — Portfolio Website
 
-Embark on an exhilarating journey of web development with my "50 Days, 50 WebDev Projects" challenge! Over the course of 50 days, immerse yourself in the world of HTML, CSS, and JavaScript as we craft 50 unique websites from scratch. Each day presents an opportunity to explore new design concepts, master coding techniques, and unleash our creativity. Join me in this exciting adventure!
+A responsive personal portfolio for Armaan Saraswat, a software developer based in Hyderabad, India. The site introduces Armaan, shares selected projects and experience, and provides direct contact and social links.
 
-Live Demo - https://armaan-saraswat-my-portfolio-website.vercel.app/
+## Live site
 
-# Join me
+[armaan-saraswat-my-portfolio-website.vercel.app](https://armaan-saraswat-my-portfolio-website.vercel.app/)
 
-Linkedin - http://www.linkedin.com/in/armaansaraswat
+## What’s included
 
-GitHub - https://github.com/Codelikeamachine
+- Personal introduction and professional background
+- Selected projects, including SecureSphere and a personal finance tracker
+- Project context, implementation details, and technology stacks
+- Experience, education, and areas of technical focus
+- Responsive navigation, current-section indication, and a back-to-top action
+- Email contact link and copy-email control
+- GitHub, LinkedIn, and Instagram profiles
 
-Instagram - https://www.instagram.com/saraswat_armaan
+## Built with
 
-With a plethora of free resources available online, including tutorials, code snippets, and open-source projects, you'll have everything you need to bring your ideas to life. Whether you're building a personal blog, an e-commerce site, a portfolio showcase, or an interactive web application, the possibilities are endless.
+- Semantic HTML
+- Custom responsive CSS
+- Vanilla JavaScript
+- Google Fonts, with system-font fallbacks
 
-Join the "50 Days, 50 WebDev Projects" challenge today and witness your proficiency in web development soar to new heights. With dedication, perseverance, and a dash of creativity, you'll emerge from this journey as a proficient web developer ready to tackle any project that comes your way.
+There is no build step or framework requirement. The site is served as static files and is configured for deployment on Vercel.
+
+## Run locally
+
+Open `index.html` in a browser or serve this folder with any static web server. Internet access is needed for Google Fonts; the page falls back to local sans-serif fonts if they are unavailable.
+
+The email action opens a draft in the visitor’s configured mail application. The adjacent control copies the email address.
+
+## Profiles
+
+- [GitHub](https://github.com/Codelikeamachine)
+- [LinkedIn](https://www.linkedin.com/in/armaansaraswat)
+- [Instagram](https://www.instagram.com/imnot_armaan)
