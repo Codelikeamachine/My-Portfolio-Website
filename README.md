@@ -18,18 +18,38 @@ A responsive personal portfolio for Armaan Saraswat, a software developer based 
 
 ## Built with
 
-- Semantic HTML
+- React for reusable page sections and interactive UI
+- TypeScript for component props and browser interactions
+- Vite for local development and production builds
 - Custom responsive CSS
-- Vanilla JavaScript
 - Google Fonts, with system-font fallbacks
 
-There is no build step or framework requirement. The site is served as static files and is configured for deployment on Vercel.
+The page is split into reusable React sections, with typed navigation, scroll tracking, reduced-motion-aware scrolling, and email-copy interactions. It is deployed as a static Vite build; it does not need a server-side runtime.
 
 ## Run locally
 
-Open `index.html` in a browser or serve this folder with any static web server. Internet access is needed for Google Fonts; the page falls back to local sans-serif fonts if they are unavailable.
+```sh
+npm install
+npm run dev
+```
 
-The email action opens a draft in the visitor’s configured mail application. The adjacent control copies the email address.
+Create and preview a production build with:
+
+```sh
+npm run build
+npm run preview
+```
+
+The email action opens a draft in the visitor’s configured mail application. The adjacent control copies the email address. Internet access is needed for Google Fonts; the page falls back to local sans-serif fonts if they are unavailable.
+
+## Vercel settings
+
+- Framework preset: **Vite**
+- Root directory: `./`
+- Build command: `npm run build`
+- Output directory: `dist`
+- Install command: automatic (`npm install`)
+- Environment variables: none required
 
 ## Profiles
 
