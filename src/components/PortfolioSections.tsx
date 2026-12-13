@@ -335,7 +335,7 @@ export function Work() {
           </div>
         </article>
         <p className="project-note">
-          More experiments and ideas are always in progress. Find me on
+          More experiments and ideas are always in progress. Find me on{" "}
           <a
             href="https://github.com/Codelikeamachine"
             target="_blank"

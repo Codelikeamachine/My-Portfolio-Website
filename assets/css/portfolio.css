@@ -135,6 +135,7 @@ button {
   position: relative;
   z-index: 2;
   padding-bottom: 15px;
+  animation: softly-enter 700ms ease-out both;
 }
 .hero-copy > .eyebrow {
   margin-bottom: 9px;
@@ -250,6 +251,15 @@ h2 em {
   position: relative;
   min-height: 480px;
   isolation: isolate;
+  animation: softly-enter 850ms 120ms ease-out both;
+}
+@keyframes softly-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 .hero-art::before {
   position: absolute;
@@ -470,6 +480,23 @@ h2 em {
   margin-bottom: 26px;
   background: var(--white);
   border: 1px solid #e8e9e2;
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .project-card:hover {
+    transform: translateY(-3px);
+    border-color: #cdd6c2;
+    box-shadow: 0 16px 34px rgb(23 32 28 / 8%);
+  }
+  .portrait-frame img {
+    transition: transform 280ms ease;
+  }
+  .hero-art:hover .portrait-frame img {
+    transform: scale(1.025);
+  }
 }
 .project-visual {
   position: relative;

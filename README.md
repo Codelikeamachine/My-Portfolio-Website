@@ -4,7 +4,7 @@ A responsive personal portfolio for Armaan Saraswat, a software developer based 
 
 ## Live site
 
-[armaan-saraswat-my-portfolio-website.vercel.app](https://armaan-saraswat-my-portfolio-website.vercel.app/)
+[armaan-saraswat-portfolio.vercel.app](https://armaan-saraswat-portfolio.vercel.app/)
 
 ## What’s included
 
